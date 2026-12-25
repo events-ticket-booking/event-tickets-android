@@ -2,12 +2,12 @@
 
 Kotlin · Jetpack Compose · MVVM · Retrofit + OkHttp · kotlinx.serialization · EncryptedSharedPreferences
 
-The phone client for the Event Tickets API in [`../backend`](../backend/README.md). **The server decides**; the app validates early, shows state, and turns errors into friendly messages. Homework brief: [`02-android-app-rules.jpg`](../docs/homework/02-android-app-rules.jpg).
+The phone client for the Event Tickets API in [`event-tickets-backend`](https://github.com/events-ticket-booking/event-tickets-backend/blob/main/README.md). **The server decides**; the app validates early, shows state, and turns errors into friendly messages. Homework brief: [`02-android-app-rules.jpg`](https://github.com/events-ticket-booking/event-tickets-docs/blob/main/homework/02-android-app-rules.jpg).
 
 ## Run it
 
-1. Start the API: `cd ../backend && docker compose up -d --build` (API on `http://localhost:8090`).
-2. Open this `android/` folder in Android Studio and let Gradle sync.
+1. Start the API: in a clone of `event-tickets-backend`, run `docker compose up -d --build` (API on `http://localhost:8090`).
+2. Open this folder in Android Studio and let Gradle sync.
 3. Run the `app` configuration on an emulator. The app calls `http://10.0.2.2:8090/`, which is your computer as seen from the emulator. On a real device, change `API_BASE_URL` in `app/build.gradle.kts` to your computer's LAN IP and add it to `res/xml/network_security_config.xml`.
 4. Log in with `admin@tickets.local` / `Admin@12345`, or tap **New here? Create an account** to register a customer.
 
@@ -44,7 +44,7 @@ Every reusable component is shown with sample data on one screen, so you can des
 - **In the app:** tap **View UI components** on the login screen.
 - **In Android Studio:** open `ui/gallery/ComponentGalleryScreen.kt` and use the Split/Design view (`ComponentGalleryPreview`).
 
-Screens only use these shared components, never Material widgets directly (see `../CLAUDE.md`). Add a new component to `ui/components/`, then add a section for it in `ComponentGalleryScreen`.
+Screens only use these shared components, never Material widgets directly (see `CLAUDE.md`). Add a new component to `ui/components/`, then add a section for it in `ComponentGalleryScreen`.
 
 ## Where each homework rule lives
 
